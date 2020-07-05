@@ -4,6 +4,8 @@
     * When delimiter switched, replace delimiter in boxes if not empty.
 * Ultimate Duplicate Counter/Remover
     * Delimiter Setting, Unduplicate Checkbox, Count/Remove Duplicates Setting
+*List Contain Checker 
+    * Case Sensitive/Insensitive
 * Shuffler - with logging [serverside]
     * Different Tournament Formats support.
 
