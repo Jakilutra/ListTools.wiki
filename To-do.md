@@ -5,7 +5,7 @@
 * Ultimate Duplicate Counter/Remover
     * Delimiter Setting, Unduplicate Checkbox, Count/Remove Duplicates Setting
 * List Checker
-    * Case Sensitive/Insensitive, Keep first N elements.
+    * Case Sensitive/Insensitive detection, Find Nth Element.
 * Shuffler - with logging [serverside]
     * Different Tournament Formats support.
 
